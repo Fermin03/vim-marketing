@@ -8,7 +8,7 @@
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'u632706881_vim_marketing');   // Cámbialo en Hostinger
 define('DB_USER', 'u632706881_vim_marketing');          // Cámbialo en Hostinger
-define('DB_PASS', 'Vimf030828.');       // Cámbialo en Hostinger
+define('DB_PASS', 'TuContrseña');       // Cámbialo en Hostinger
 define('DB_CHARSET', 'utf8mb4');
 
 // CORREO
