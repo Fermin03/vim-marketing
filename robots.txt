@@ -1,0 +1,13 @@
+# robots.txt — VIM Marketing
+# vimmarketing.com.mx
+
+User-agent: *
+Allow: /
+
+# Bloquear archivos sensibles
+Disallow: /config.php
+Disallow: /contact.php
+Disallow: /phpmailer/
+
+# Sitemap
+Sitemap: https://vimmarketing.com.mx/sitemap.xml
